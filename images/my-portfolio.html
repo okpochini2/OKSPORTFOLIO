@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Okpochini | Frontend Developer</title>
+
+<style>
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:"Times New Roman";
+  background:radial-gradient(circle, #548, #876, #668);
+  color:#fff;
+  overflow-x:hidden;
+  font-size:18px;
+}
+
+/* ================= NAV ================= */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#222;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 20px;
+  z-index:1000;
+}
+
+.logo{
+  font-size:18px;
+  font-weight:bold;
+}
+
+/* TOGGLE */
+.menu-toggle{
+  width:30px;
+  height:30px;
+  cursor:pointer;
+  display:none;
+}
+
+.menu-toggle img{
+  width:26px;
+  height:26px;
+  filter:brightness(0) invert(1);
+}
+
+/* NAV LINKS – DESKTOP DEFAULT */
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+nav ul li a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* ================= HERO ================= */
+header{
+  padding:130px 20px 70px;
+  text-align:center;
+  background:radial-gradient(#555, #654, #fff);
+}
+
+header h1{
+  font-size:32px;
+  margin-bottom:10px;
+}
+
+header p{
+  max-width:650px;
+  margin:0 auto 20px;
+}
+
+.btn{
+  display:inline-block;
+  padding:10px 20px;
+  background:#0a58ca;
+  color:#fff;
+  text-decoration:none;
+  border-radius:5px;
+  margin:5px;
+  box-shadow:0 0 20px wheat;
+}
+
+/* ================= SECTIONS ================= */
+section{
+  padding:60px 20px;
+  max-width:1000px;
+  margin:auto;
+}
+
+.h3{
+  margin-bottom: 30px;
+}
+
+/* ================= ABOUT ================= */
+.about-wrapper{
+  display:flex;
+  gap:30px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.about-img{
+  flex: 0 0 180px;
+  text-align: center;
+}
+
+.about-text{
+  flex: 1;
+}
+
+.about-img img{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  object-fit:cover;
+  box-shadow:0 0 50px black;
+  background: #000;
+}
+
+/* ================= PROJECTS ================= */
+#projects{
+  background:radial-gradient(#346, #7768, white);
+  color:#000;
+  border-radius:10px;
+}
+
+.project-grid{
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.project-card{
+  flex:1 1 280px;
+  background:radial-gradient(circle, white, wheat, #976);
+  border-radius:10px;
+  box-shadow:0 0 30px black;
+  transition:0.3s;
+  overflow: hidden;
+}
+
+.h2{
+  margin-bottom: 25px;
+}
+
+.project-card:hover{
+  transform: translateY(-6px);
+}
+
+.project-card div{
+  padding: 15px;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+
+  .menu-toggle{
+    display:block;
+    z-index:1100;
+    }
+
+  /* MOBILE SIDE MENU */
+  nav ul{
+    position:fixed;
+    top:0;
+    right:-260px;
+    width:260px;
+    height:100vh;
+    background:#222;
+    flex-direction:column;
+    align-items:center;
+    padding-top:80px;
+    transition:0.4s ease;
+    z-index: 1000;
+  }
+
+  nav ul.show{
+    right:0;
+  }
+
+  nav ul li{
+    padding:15px 0;
+  }
+
+  .about-wrapper{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  header h1{
+    font-size:24px;
+  }
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#222;
+  padding:20px;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">OKS DEV</div>
+
+  <div class="menu-toggle" id="menuToggle">
+    <img id="toggleIcon" src="Photo-1.png" alt="Menu">
+  </div>
+
+  <ul id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header id="home">
+  <h1>Frontend Web Developer Building Fast, Responsive Websites</h1>
+  <p>I help businesses and turn ideas into clean, mobile-friendly websites using HTML, CSS, JAVASCRIPT and REACT.</p>
+  <a href="#projects" class="btn">View My Work</a>
+  <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<section id="about">
+  <h2 class="h3">About Me</h2>
+  <div class="about-wrapper">
+    <div class="about-img">
+    <img src="images/Photo-3.png" alt="Okpochini Frontend Developer">
+    </div>
+
+    <div class="about-text">
+    <p>I'm a frontend web Developer focused on building responsive, user-friendly websites
+      that can work perfectly on all devives.
+      <br><br>
+      I specialize in HTML, CSS, JAVASCRIPT and REACT.
+      I help client launch fast, clean, and reliable web solutions.
+    </p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="h2">Featured Projects</h2>
+  
+  <div class="project-grid">
+  <div class="project-card">
+  <div>
+    <h3>Alex Home & Properties</h3>
+    <p>
+      A responsive real estate landing page showcasting proprties, pricing, and 
+      contact details
+    </p>
+    <strong>HTML CSS JAVASCRIPT
+    </strong><br><br>
+     <p>My YouTube Tech channel that shows my coding skills</p>
+     <br>
+     <a href="http://Okpochini2.github.io/FEMIALEX-WEBSITE/HOMERS.html"target="_blank" class="btn">Live Demo</a>
+     <a href="https://youtube.com/@okpochinistanley?si=acfcMPkPi4zSNxV0" class="btn">YouTube Blog</a>
+  </div>
+  </div>
+  </div>
+</section>
+
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: okpochinistanley21@email.com</p>
+</section>
+
+<footer>&copy; 2026 OKS DEV</footer>
+
+<script>
+const toggle = document.getElementById("menuToggle");
+const nav = document.getElementById("navLinks");
+const icon = document.getElementById("toggleIcon");
+
+const openIcon = "images/Photo-1.png";
+const closeIcon = "images/Photo-2.png";
+
+let isOpen = false;
+
+function isMobile(){
+  return window.innerWidth <= 768;
+}
+
+// Reset menu on load
+nav.classList.remove("show");
+icon.src = openIcon;
+
+toggle.addEventListener("click", () => {
+  if(!isMobile()) return;
+
+  isOpen = !isOpen;
+  nav.classList.toggle("show");
+  icon.src = isOpen ? closeIcon : openIcon;
+});
+
+// Fix resize issues
+window.addEventListener("resize", () => {
+  if(!isMobile()){
+    nav.classList.remove("show");
+    icon.src = openIcon;
+    isOpen = false;
+  }
+});
+</script>
+
+</body>
+</html>
